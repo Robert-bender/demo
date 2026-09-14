@@ -1,0 +1,14 @@
+# Android Studio
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Build outputs
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Misc
+.DS_Store
