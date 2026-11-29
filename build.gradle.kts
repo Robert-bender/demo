@@ -2,3 +2,8 @@
 plugins {
     alias(libs.plugins.android.application) apply false
 }
+configurations.all {
+    resolutionStrategy {
+        force("androidx.activity:activity:1.9.0")
+    }
+}

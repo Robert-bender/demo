@@ -10,7 +10,8 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Demo">
+        android:theme="@style/Theme.AndroidWork1">
+        <!-- 启动页：纯 Compose 入口页 -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -21,6 +22,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- 通用 XML 布局承载页：按 Intent extra 加载线性/表格/约束1/约束2 布局 -->
+        <activity
+            android:name=".XmlDemoActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 实验2 最后一页：Compose 待办清单 -->
+        <activity
+            android:name=".TodoComposeActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

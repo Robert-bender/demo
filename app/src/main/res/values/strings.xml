@@ -1,3 +1,32 @@
 <resources>
-    <string name="app_name">Demo</string>
+    <string name="app_name">AndroidWork1</string>
+
+    <string name="table_title">Hello TableLayout</string>
+    <string name="table_layout_4_open">Open...</string>
+    <string name="table_layout_4_open_shortcut">Ctrl+O</string>
+    <string name="table_layout_4_save">Save...</string>
+    <string name="table_layout_4_save_shortcut">Ctrl+S</string>
+    <string name="table_layout_4_new">Save As...</string>
+    <string name="table_layout_4_new_shortcut">Ctrl+Shift+S</string>
+    <string name="table_layout_4_exit">Import</string>
+    <string name="table_layout_4_exit_shortcut"></string>
+    <string name="table_layout_4_help">Export</string>
+    <string name="table_layout_4_help_shortcut">Ctrl+E</string>
+    <string name="table_layout_4_about">Quit</string>
+    <string name="table_layout_4_about_shortcut"></string>
+
+    <string name="mars">MARS</string>
+    <string name="dca">DCA</string>
+    <string name="rovers">Rovers</string>
+    <string name="flights">Flights</string>
+    <string name="space_stations">Space Stations</string>
+    <string name="depart">DEPART</string>
+    <string name="one_way">One Way</string>
+    <string name="one_traveller">1 Traveller</string>
+    <string name="img_galaxy">galaxy background</string>
+    <string name="img_rocket">rocket icon</string>
+    <string name="img_double_arrows">double arrows</string>
+    <string name="img_space_station">space station icon</string>
+    <string name="img_rocket2">small rocket icon</string>
+    <string name="img_rover">rover icon</string>
 </resources>
