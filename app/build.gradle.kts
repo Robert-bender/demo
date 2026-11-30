@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.demo"
+    namespace = "com.example.exp03"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.demo"
+        applicationId = "com.example.exp03"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
@@ -32,12 +32,12 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidx.activity.ktx)
-    implementation(libs.androidx.appcompat)
-    implementation(libs.androidx.constraintlayout)
-    implementation(libs.androidx.core.ktx)
+    implementation(libs.activity.ktx)
+    implementation(libs.appcompat)
+    implementation(libs.constraintlayout)
     implementation(libs.material)
+    implementation(libs.recyclerview)
     testImplementation(libs.junit)
-    androidTestImplementation(libs.androidx.espresso.core)
-    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.espresso.core)
+    androidTestImplementation(libs.ext.junit)
 }
