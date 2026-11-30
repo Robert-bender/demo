@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- ActionMode 选中时背景填充为蓝色 -->
+    <item android:state_activated="true">
+        <shape>
+            <solid android:color="#90CAF9" />
+        </shape>
+    </item>
+    <!-- 默认透明 -->
+    <item android:drawable="@android:color/transparent" />
+</selector>
